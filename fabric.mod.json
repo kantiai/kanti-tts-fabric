@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "kanti_tts",
+  "version": "1.0.1",
+  "name": "Kanti TTS",
+  "description": "Speech for your Minecraft mod: KantiMod.speak(\"The ferry leaves at six.\") and the player hears it. Offline, no API key.",
+  "authors": [
+    "Kanti AI"
+  ],
+  "contact": {
+    "homepage": "https://kantiai.com/?utm_source=fabric&utm_medium=modlist",
+    "sources": "https://github.com/kantiai/kanti-tts-fabric",
+    "issues": "https://github.com/kantiai/kanti-tts-fabric/issues"
+  },
+  "icon": "icon.png",
+  "environment": "client",
+  "license": "Apache-2.0",
+  "entrypoints": {
+    "client": [
+      "io.kantiai.KantiMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "java": ">=17"
+  }
+}
